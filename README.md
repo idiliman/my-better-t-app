@@ -78,3 +78,4 @@ my-better-t-app/
 - `bun run dev:native`: Start the React Native/Expo development server
 - `bun run db:push`: Push schema changes to database
 - `bun run db:studio`: Open database studio UI
+# my-better-t-app
